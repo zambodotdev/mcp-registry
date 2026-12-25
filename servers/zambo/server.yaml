@@ -10,7 +10,7 @@ meta:
     - remote
 about:
   title: Zambo
-  description: The verifiable work layer for AI. 153 tools for cross-AI continuity and client handovers, with a verifiable AER-1 receipt for every job.
+  description: The verifiable work layer for AI. 154 tools behind one endpoint, and every job returns a verifiable AER-1 receipt that anyone can recheck free.
   icon: https://raw.githubusercontent.com/zambodotdev/zambo-mcp/main/assets/logo-400.png
 remote:
   transport_type: streamable-http
